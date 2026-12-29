@@ -1,0 +1,9 @@
+project: savantenvs/duckdb-postgres
+target: fuzz_hstore
+cmds:
+  - cmd: /mayhem/fuzz_hstore
+    libfuzzer: true
+    timeout: 10
+    testsuite:
+      - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+      - file://mayhem/fuzz_hstore/testsuite
